@@ -54,7 +54,7 @@ class DeferredServicesProviderTest extends TestCase
         $expectations = [
             \Illuminate\Support\ServiceProvider::class,
             \Illuminate\Contracts\Support\DeferrableProvider::class,
-            \Arcanedev\Support\Providers\ServiceProvider::class,
+            \Arcanedev\LogViewer\Support\Providers\ServiceProvider::class,
             DeferredServicesProvider::class,
         ];
 
