@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace Arcanedev\LogViewer\Http\Routes;
 
 use Arcanedev\LogViewer\Http\Controllers\LogViewerController;
-use Arcanedev\Support\Routing\RouteRegistrar;
+use Arcanedev\LogViewer\Support\Routing\RouteRegistrar;
 
 /**
  * Class     LogViewerRoute

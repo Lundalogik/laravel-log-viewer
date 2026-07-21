@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace Arcanedev\LogViewer\Providers;
 
 use Arcanedev\LogViewer\Http\Routes\LogViewerRoute;
-use Arcanedev\Support\Providers\RouteServiceProvider as ServiceProvider;
+use Arcanedev\LogViewer\Support\Providers\RouteServiceProvider as ServiceProvider;
 
 /**
  * Class     RouteServiceProvider

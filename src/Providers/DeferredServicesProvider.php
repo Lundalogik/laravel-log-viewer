@@ -13,7 +13,7 @@ use Arcanedev\LogViewer\Contracts\Utilities\LogMenu as LogMenuContract;
 use Arcanedev\LogViewer\Contracts\Utilities\LogStyler as LogStylerContract;
 use Arcanedev\LogViewer\LogViewer;
 use Arcanedev\LogViewer\Utilities;
-use Arcanedev\Support\Providers\ServiceProvider;
+use Arcanedev\LogViewer\Support\Providers\ServiceProvider;
 use Illuminate\Contracts\Support\DeferrableProvider;
 
 /**

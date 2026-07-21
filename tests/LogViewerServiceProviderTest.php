@@ -50,8 +50,8 @@ class LogViewerServiceProviderTest extends TestCase
     {
         $expectations = [
             \Illuminate\Support\ServiceProvider::class,
-            \Arcanedev\Support\Providers\ServiceProvider::class,
-            \Arcanedev\Support\Providers\PackageServiceProvider::class,
+            \Arcanedev\LogViewer\Support\Providers\ServiceProvider::class,
+            \Arcanedev\LogViewer\Support\Providers\PackageServiceProvider::class,
             LogViewerServiceProvider::class,
         ];
 

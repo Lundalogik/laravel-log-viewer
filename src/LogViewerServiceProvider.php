@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace Arcanedev\LogViewer;
 
-use Arcanedev\Support\Providers\PackageServiceProvider;
+use Arcanedev\LogViewer\Support\Providers\PackageServiceProvider;
 
 /**
  * Class     LogViewerServiceProvider
